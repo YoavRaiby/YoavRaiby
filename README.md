@@ -11,7 +11,7 @@
 ### 🛡️ About me
 
 - 🎓 Studying **Software Engineering** at The Open University of Israel
-- 🌐 Studied **Information & Communication Technology (ICT)** at Kinneret College
+- 🌐 Certified **Practical Engineer in Communication Systems** (Kinneret College, 2025)
 - 🔐 Focused on **networking, information security and Linux systems**
 - 🏫 Graduated the **Systems Planning & Programming ("Cyber") track** at ORT Shapira with highest honors
 - ⚙️ I like building things close to the system: from Assembly games to secure client/server monitoring tools
