@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yoav-raiby"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
@@ -51,9 +50,7 @@
 | Project | What it does | Tech |
 |---|---|---|
 | [**Multi-Site Enterprise Network**](https://github.com/YoavRaiby/enterprise-network-project) | Practical Engineer final project: secure network for a 3-branch company (Tel Aviv, Mitzpe Ramon, California), built in Cisco Packet Tracer. | VLAN/VTP · HSRP · OSPF · EIGRP · BGP · NAT · IPsec VPN · Cisco ASA |
-| [**Network Monitoring & Threat Detection System**](https://github.com/YoavRaiby/REPO) | Organizational system that monitors computers and flags hostile network data. Secure server–client communication, handles many clients in parallel. | Python · SSL · Multithreading · Sockets · CSV |
-| [**Basketball Game in Assembly**](https://github.com/YoavRaiby/REPO) | A playable basketball game written in x86 Assembly, with low-level memory management and game physics calculations. | Assembly x86 |
-| [**VeriFruit**](https://github.com/YoavRaiby/verifruit) | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. | React · TypeScript · TensorFlow.js · Firebase · Tailwind |
+| **VeriFruit** *(private for now)* | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. | React · TypeScript · TensorFlow.js · Firebase · Tailwind |
 | [**C++ OOP Exercises**](https://github.com/YoavRaiby/CPP) | Object-oriented C++ coursework: classes, inheritance and polymorphism (trip manager, bakery system). | C++ |
 
 ---
