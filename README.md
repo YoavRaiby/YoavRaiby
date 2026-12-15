@@ -14,6 +14,7 @@
 - 🌐 Certified **Practical Engineer in Communication Systems** (Kinneret College, 2025)
 - 🔐 Focused on **networking, information security and Linux systems**
 - 🏫 Graduated the **Systems Planning & Programming ("Cyber") track** at ORT Shapira with highest honors
+- 🐳 Ship what I build: Docker, Docker Compose and CI/CD pipelines with GitHub Actions
 - ⚙️ I like building things close to the system: from Assembly games to secure client/server monitoring tools
 - 🌱 Currently deepening my skills in network security and secure software development
 
@@ -35,13 +36,21 @@
 
 `Cisco Packet Tracer` `Cisco IOS`
 
+**DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,mongodb" alt="DevOps"/>
+</p>
+
+`Docker` `Docker Compose` `GitHub Actions (CI/CD)` `GitHub Pages` `MongoDB`
+
 **Systems & Tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,react,nodejs,tailwind,firebase,git" alt="Systems and tools"/>
 </p>
 
-`Linux server admin (DNS · FTP · Mail · Web · SQL)` `React` `Node.js` `WinForms` `ESP32`
+`Linux server admin (DNS · FTP · Mail · Web · SQL)` `React` `Node.js` `Express` `TensorFlow / Keras` `WinForms` `ESP32`
 
 ---
 
@@ -49,8 +58,9 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**Multi-Site Enterprise Network**](https://github.com/YoavRaiby/enterprise-network-project) | Practical Engineer final project: secure network for a 3-branch company (Tel Aviv, Mitzpe Ramon, California), built in Cisco Packet Tracer. | VLAN/VTP · HSRP · OSPF · EIGRP · BGP · NAT · IPsec VPN · Cisco ASA |
-| [**VeriFruit**](https://github.com/YoavRaiby/verifruit) | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. | React · TypeScript · TensorFlow.js · Firebase · Tailwind |
+| [**Oy Vey Pay**](https://github.com/YoavRaiby/oy-vey-pay) | Full-stack expense tracker with multi-currency support, packaged as one Docker image with MongoDB in Compose. CI lints, tests and smoke-tests the whole stack on every push. | React · Node.js · Express · MongoDB · Docker · GitHub Actions |
+| [**Multi-Site Enterprise Network**](https://github.com/YoavRaiby/enterprise-network-project) | Practical Engineer final project: secure network for a 3-branch company (Tel Aviv, Mitzpe Ramon, California), built in Cisco Packet Tracer, plus practice labs and config samples. | VLAN/VTP · HSRP · OSPF · EIGRP · BGP · NAT · IPsec VPN · Cisco ASA |
+| [**VeriFruit**](https://github.com/YoavRaiby/verifruit) · [live demo](https://yoavraiby.github.io/verifruit/) | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. Includes the EfficientNetB3 training pipeline for the avocado model. | React · TypeScript · TensorFlow · Firebase · GitHub Pages |
 | [**C++ OOP Exercises**](https://github.com/YoavRaiby/CPP) | Object-oriented C++ coursework: classes, inheritance and polymorphism (trip manager, bakery system). | C++ |
 
 ---
