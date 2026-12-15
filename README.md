@@ -58,9 +58,9 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**Oy Vey Pay**](https://github.com/YoavRaiby/oy-vey-pay) | Full-stack expense tracker with multi-currency support, packaged as one Docker image with MongoDB in Compose. CI lints, tests and smoke-tests the whole stack on every push. | React · Node.js · Express · MongoDB · Docker · GitHub Actions |
+| [**Oy Vey Pay**](https://github.com/YoavRaiby/oy-vey-pay) · [live demo](https://yoavraiby.github.io/oy-vey-pay/) | Full-stack expense tracker with multi-currency support, packaged as one Docker image with MongoDB in Compose. CI lints, tests and smoke-tests the whole stack on every push. | React · Node.js · Express · MongoDB · Docker · GitHub Actions |
 | [**Multi-Site Enterprise Network**](https://github.com/YoavRaiby/enterprise-network-project) | Practical Engineer final project: secure network for a 3-branch company (Tel Aviv, Mitzpe Ramon, California), built in Cisco Packet Tracer, plus practice labs and config samples. | VLAN/VTP · HSRP · OSPF · EIGRP · BGP · NAT · IPsec VPN · Cisco ASA |
-| [**VeriFruit**](https://github.com/YoavRaiby/verifruit) · [live demo](https://yoavraiby.github.io/verifruit/) | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. Includes the EfficientNetB3 training pipeline for the avocado model. | React · TypeScript · TensorFlow · Firebase · GitHub Pages |
+| [**VeriFruit**](https://github.com/YoavRaiby/verifruit) | Web app that checks the freshness and ripeness of fruits and vegetables from a photo, with in-browser image models, user accounts and per-produce guides. Includes the EfficientNetB3 training pipeline for the avocado model. | React · TypeScript · TensorFlow · Firebase |
 | [**C++ OOP Exercises**](https://github.com/YoavRaiby/CPP) | Object-oriented C++ coursework: classes, inheritance and polymorphism (trip manager, bakery system). | C++ |
 
 ---
